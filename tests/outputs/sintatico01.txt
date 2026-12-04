@@ -1,0 +1,615 @@
+Starting parse
+Entering state 0
+Stack now 0
+Reading a token
+Next token is token PROGRAMA ()
+Shifting token PROGRAMA ()
+Entering state 1
+Stack now 0 1
+Reading a token
+Next token is token TIPO_INTEIRO ()
+LAC: initial context established for TIPO_INTEIRO
+LAC: checking lookahead TIPO_INTEIRO: R2 G3 S5
+Reducing stack by rule 2 (line 53):
+-> $$ = nterm declaracoes ()
+Entering state 3
+Stack now 0 1 3
+Next token is token TIPO_INTEIRO ()
+Shifting token TIPO_INTEIRO ()
+LAC: initial context discarded due to shift
+Entering state 5
+Stack now 0 1 3 5
+Reading a token
+Next token is token IDENTIFICADOR ()
+LAC: initial context established for IDENTIFICADOR
+LAC: checking lookahead IDENTIFICADOR: R6 G15 S45
+Reducing stack by rule 6 (line 63):
+   $1 = token TIPO_INTEIRO ()
+-> $$ = nterm tipo_escalar ()
+Entering state 15
+Stack now 0 1 3 15
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+LAC: initial context discarded due to shift
+Entering state 45
+Stack now 0 1 3 15 45
+Reading a token
+Next token is token VIRGULA ()
+LAC: initial context established for VIRGULA
+LAC: checking lookahead VIRGULA: R10 G46 S75
+Reducing stack by rule 10 (line 73):
+   $1 = token IDENTIFICADOR ()
+-> $$ = nterm lista_identificadores ()
+Entering state 46
+Stack now 0 1 3 15 46
+Next token is token VIRGULA ()
+Shifting token VIRGULA ()
+LAC: initial context discarded due to shift
+Entering state 75
+Stack now 0 1 3 15 46 75
+Reading a token
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+Entering state 95
+Stack now 0 1 3 15 46 75 95
+Reading a token
+Next token is token PONTO ()
+LAC: initial context established for PONTO
+LAC: checking lookahead PONTO: R11 G46 S74
+Reducing stack by rule 11 (line 74):
+   $1 = nterm lista_identificadores ()
+   $2 = token VIRGULA ()
+   $3 = token IDENTIFICADOR ()
+-> $$ = nterm lista_identificadores ()
+Entering state 46
+Stack now 0 1 3 15 46
+Next token is token PONTO ()
+Shifting token PONTO ()
+LAC: initial context discarded due to shift
+Entering state 74
+Stack now 0 1 3 15 46 74
+Reading a token
+Next token is token TIPO_REAL ()
+LAC: initial context established for TIPO_REAL
+LAC: checking lookahead TIPO_REAL: R4 G14 R3 G3 S6
+Reducing stack by rule 4 (line 58):
+   $1 = nterm tipo_escalar ()
+   $2 = nterm lista_identificadores ()
+   $3 = token PONTO ()
+-> $$ = nterm declaracao ()
+Entering state 14
+Stack now 0 1 3 14
+Next token is token TIPO_REAL ()
+Reducing stack by rule 3 (line 54):
+   $1 = nterm declaracoes ()
+   $2 = nterm declaracao ()
+-> $$ = nterm declaracoes ()
+Entering state 3
+Stack now 0 1 3
+Next token is token TIPO_REAL ()
+Shifting token TIPO_REAL ()
+LAC: initial context discarded due to shift
+Entering state 6
+Stack now 0 1 3 6
+Reading a token
+Next token is token IDENTIFICADOR ()
+LAC: initial context established for IDENTIFICADOR
+LAC: checking lookahead IDENTIFICADOR: R7 G15 S45
+Reducing stack by rule 7 (line 64):
+   $1 = token TIPO_REAL ()
+-> $$ = nterm tipo_escalar ()
+Entering state 15
+Stack now 0 1 3 15
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+LAC: initial context discarded due to shift
+Entering state 45
+Stack now 0 1 3 15 45
+Reading a token
+Next token is token PONTO ()
+LAC: initial context established for PONTO
+LAC: checking lookahead PONTO: R10 G46 S74
+Reducing stack by rule 10 (line 73):
+   $1 = token IDENTIFICADOR ()
+-> $$ = nterm lista_identificadores ()
+Entering state 46
+Stack now 0 1 3 15 46
+Next token is token PONTO ()
+Shifting token PONTO ()
+LAC: initial context discarded due to shift
+Entering state 74
+Stack now 0 1 3 15 46 74
+Reading a token
+Next token is token IDENTIFICADOR ()
+LAC: initial context established for IDENTIFICADOR
+LAC: checking lookahead IDENTIFICADOR: R4 G14 R3 G3 S13
+Reducing stack by rule 4 (line 58):
+   $1 = nterm tipo_escalar ()
+   $2 = nterm lista_identificadores ()
+   $3 = token PONTO ()
+-> $$ = nterm declaracao ()
+Entering state 14
+Stack now 0 1 3 14
+Next token is token IDENTIFICADOR ()
+Reducing stack by rule 3 (line 54):
+   $1 = nterm declaracoes ()
+   $2 = nterm declaracao ()
+-> $$ = nterm declaracoes ()
+Entering state 3
+Stack now 0 1 3
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+LAC: initial context discarded due to shift
+Entering state 13
+Stack now 0 1 3 13
+Reading a token
+Next token is token ATRIBUICAO ()
+LAC: initial context established for ATRIBUICAO
+LAC: checking lookahead ATRIBUICAO: R34 G24 S52
+Reducing stack by rule 34 (line 138):
+   $1 = token IDENTIFICADOR ()
+-> $$ = nterm variavel ()
+Entering state 24
+Stack now 0 1 3 24
+Next token is token ATRIBUICAO ()
+Shifting token ATRIBUICAO ()
+LAC: initial context discarded due to shift
+Entering state 52
+Stack now 0 1 3 24 52
+Reading a token
+Next token is token NUM_INTEIRO ()
+Shifting token NUM_INTEIRO ()
+Entering state 33
+Stack now 0 1 3 24 52 33
+Reading a token
+Next token is token PONTO ()
+LAC: initial context established for PONTO
+LAC: checking lookahead PONTO: R42 G38 R41 G37 R38 G79 S98
+Reducing stack by rule 42 (line 156):
+   $1 = token NUM_INTEIRO ()
+-> $$ = nterm fator ()
+Entering state 38
+Stack now 0 1 3 24 52 38
+Next token is token PONTO ()
+Reducing stack by rule 41 (line 152):
+   $1 = nterm fator ()
+-> $$ = nterm termo ()
+Entering state 37
+Stack now 0 1 3 24 52 37
+Next token is token PONTO ()
+Reducing stack by rule 38 (line 146):
+   $1 = nterm termo ()
+-> $$ = nterm expressao ()
+Entering state 79
+Stack now 0 1 3 24 52 79
+Next token is token PONTO ()
+Shifting token PONTO ()
+LAC: initial context discarded due to shift
+Entering state 98
+Stack now 0 1 3 24 52 79 98
+Reading a token
+Next token is token IDENTIFICADOR ()
+LAC: initial context established for IDENTIFICADOR
+LAC: checking lookahead IDENTIFICADOR: R22 G19 R17 G18 R15 G17 S13
+Reducing stack by rule 22 (line 101):
+   $1 = nterm variavel ()
+   $2 = token ATRIBUICAO ()
+   $3 = nterm expressao ()
+   $4 = token PONTO ()
+-> $$ = nterm atribuicao ()
+Entering state 19
+Stack now 0 1 3 19
+Next token is token IDENTIFICADOR ()
+Reducing stack by rule 17 (line 93):
+   $1 = nterm atribuicao ()
+-> $$ = nterm comando ()
+Entering state 18
+Stack now 0 1 3 18
+Next token is token IDENTIFICADOR ()
+Reducing stack by rule 15 (line 88):
+   $1 = nterm comando ()
+-> $$ = nterm comandos ()
+Entering state 17
+Stack now 0 1 3 17
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+LAC: initial context discarded due to shift
+Entering state 13
+Stack now 0 1 3 17 13
+Reading a token
+Next token is token ATRIBUICAO ()
+LAC: initial context established for ATRIBUICAO
+LAC: checking lookahead ATRIBUICAO: R34 G24 S52
+Reducing stack by rule 34 (line 138):
+   $1 = token IDENTIFICADOR ()
+-> $$ = nterm variavel ()
+Entering state 24
+Stack now 0 1 3 17 24
+Next token is token ATRIBUICAO ()
+Shifting token ATRIBUICAO ()
+LAC: initial context discarded due to shift
+Entering state 52
+Stack now 0 1 3 17 24 52
+Reading a token
+Next token is token NUM_INTEIRO ()
+Shifting token NUM_INTEIRO ()
+Entering state 33
+Stack now 0 1 3 17 24 52 33
+Reading a token
+Next token is token PONTO ()
+LAC: initial context established for PONTO
+LAC: checking lookahead PONTO: R42 G38 R41 G37 R38 G79 S98
+Reducing stack by rule 42 (line 156):
+   $1 = token NUM_INTEIRO ()
+-> $$ = nterm fator ()
+Entering state 38
+Stack now 0 1 3 17 24 52 38
+Next token is token PONTO ()
+Reducing stack by rule 41 (line 152):
+   $1 = nterm fator ()
+-> $$ = nterm termo ()
+Entering state 37
+Stack now 0 1 3 17 24 52 37
+Next token is token PONTO ()
+Reducing stack by rule 38 (line 146):
+   $1 = nterm termo ()
+-> $$ = nterm expressao ()
+Entering state 79
+Stack now 0 1 3 17 24 52 79
+Next token is token PONTO ()
+Shifting token PONTO ()
+LAC: initial context discarded due to shift
+Entering state 98
+Stack now 0 1 3 17 24 52 79 98
+Reading a token
+Next token is token IDENTIFICADOR ()
+LAC: initial context established for IDENTIFICADOR
+LAC: checking lookahead IDENTIFICADOR: R22 G19 R17 G51 R16 G17 S13
+Reducing stack by rule 22 (line 101):
+   $1 = nterm variavel ()
+   $2 = token ATRIBUICAO ()
+   $3 = nterm expressao ()
+   $4 = token PONTO ()
+-> $$ = nterm atribuicao ()
+Entering state 19
+Stack now 0 1 3 17 19
+Next token is token IDENTIFICADOR ()
+Reducing stack by rule 17 (line 93):
+   $1 = nterm atribuicao ()
+-> $$ = nterm comando ()
+Entering state 51
+Stack now 0 1 3 17 51
+Next token is token IDENTIFICADOR ()
+Reducing stack by rule 16 (line 89):
+   $1 = nterm comandos ()
+   $2 = nterm comando ()
+-> $$ = nterm comandos ()
+Entering state 17
+Stack now 0 1 3 17
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+LAC: initial context discarded due to shift
+Entering state 13
+Stack now 0 1 3 17 13
+Reading a token
+Next token is token ATRIBUICAO ()
+LAC: initial context established for ATRIBUICAO
+LAC: checking lookahead ATRIBUICAO: R34 G24 S52
+Reducing stack by rule 34 (line 138):
+   $1 = token IDENTIFICADOR ()
+-> $$ = nterm variavel ()
+Entering state 24
+Stack now 0 1 3 17 24
+Next token is token ATRIBUICAO ()
+Shifting token ATRIBUICAO ()
+LAC: initial context discarded due to shift
+Entering state 52
+Stack now 0 1 3 17 24 52
+Reading a token
+Next token is token ABRE_PARENTESES ()
+Shifting token ABRE_PARENTESES ()
+Entering state 72
+Stack now 0 1 3 17 24 52 72
+Reading a token
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+Entering state 13
+Stack now 0 1 3 17 24 52 72 13
+Reading a token
+Next token is token SOMA ()
+LAC: initial context established for SOMA
+LAC: checking lookahead SOMA: R34 G35 R44 G38 R41 G37 R38 G93 S63
+Reducing stack by rule 34 (line 138):
+   $1 = token IDENTIFICADOR ()
+-> $$ = nterm variavel ()
+Entering state 35
+Stack now 0 1 3 17 24 52 72 35
+Next token is token SOMA ()
+Reducing stack by rule 44 (line 158):
+   $1 = nterm variavel ()
+-> $$ = nterm fator ()
+Entering state 38
+Stack now 0 1 3 17 24 52 72 38
+Next token is token SOMA ()
+Reducing stack by rule 41 (line 152):
+   $1 = nterm fator ()
+-> $$ = nterm termo ()
+Entering state 37
+Stack now 0 1 3 17 24 52 72 37
+Next token is token SOMA ()
+Reducing stack by rule 38 (line 146):
+   $1 = nterm termo ()
+-> $$ = nterm expressao ()
+Entering state 93
+Stack now 0 1 3 17 24 52 72 93
+Next token is token SOMA ()
+Shifting token SOMA ()
+LAC: initial context discarded due to shift
+Entering state 63
+Stack now 0 1 3 17 24 52 72 93 63
+Reading a token
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+Entering state 13
+Stack now 0 1 3 17 24 52 72 93 63 13
+Reading a token
+Next token is token FECHA_PARENTESES ()
+LAC: initial context established for FECHA_PARENTESES
+LAC: checking lookahead FECHA_PARENTESES: R34 G35 R44 G38 R41 G84 R36 G93 S82
+Reducing stack by rule 34 (line 138):
+   $1 = token IDENTIFICADOR ()
+-> $$ = nterm variavel ()
+Entering state 35
+Stack now 0 1 3 17 24 52 72 93 63 35
+Next token is token FECHA_PARENTESES ()
+Reducing stack by rule 44 (line 158):
+   $1 = nterm variavel ()
+-> $$ = nterm fator ()
+Entering state 38
+Stack now 0 1 3 17 24 52 72 93 63 38
+Next token is token FECHA_PARENTESES ()
+Reducing stack by rule 41 (line 152):
+   $1 = nterm fator ()
+-> $$ = nterm termo ()
+Entering state 84
+Stack now 0 1 3 17 24 52 72 93 63 84
+Next token is token FECHA_PARENTESES ()
+Reducing stack by rule 36 (line 144):
+   $1 = nterm expressao ()
+   $2 = token SOMA ()
+   $3 = nterm termo ()
+-> $$ = nterm expressao ()
+Entering state 93
+Stack now 0 1 3 17 24 52 72 93
+Next token is token FECHA_PARENTESES ()
+Shifting token FECHA_PARENTESES ()
+LAC: initial context discarded due to shift
+Entering state 82
+Stack now 0 1 3 17 24 52 72 93 82
+Reading a token
+Next token is token DIVISAO ()
+LAC: initial context established for DIVISAO
+LAC: checking lookahead DIVISAO: R45 G38 R41 G37 S67
+Reducing stack by rule 45 (line 159):
+   $1 = token ABRE_PARENTESES ()
+   $2 = nterm expressao ()
+   $3 = token FECHA_PARENTESES ()
+-> $$ = nterm fator ()
+Entering state 38
+Stack now 0 1 3 17 24 52 38
+Next token is token DIVISAO ()
+Reducing stack by rule 41 (line 152):
+   $1 = nterm fator ()
+-> $$ = nterm termo ()
+Entering state 37
+Stack now 0 1 3 17 24 52 37
+Next token is token DIVISAO ()
+Shifting token DIVISAO ()
+LAC: initial context discarded due to shift
+Entering state 67
+Stack now 0 1 3 17 24 52 37 67
+Reading a token
+Next token is token NUM_INTEIRO ()
+Shifting token NUM_INTEIRO ()
+Entering state 33
+Stack now 0 1 3 17 24 52 37 67 33
+Reading a token
+Next token is token PONTO ()
+LAC: initial context established for PONTO
+LAC: checking lookahead PONTO: R42 G88 R40 G37 R38 G79 S98
+Reducing stack by rule 42 (line 156):
+   $1 = token NUM_INTEIRO ()
+-> $$ = nterm fator ()
+Entering state 88
+Stack now 0 1 3 17 24 52 37 67 88
+Next token is token PONTO ()
+Reducing stack by rule 40 (line 151):
+   $1 = nterm termo ()
+   $2 = token DIVISAO ()
+   $3 = nterm fator ()
+-> $$ = nterm termo ()
+Entering state 37
+Stack now 0 1 3 17 24 52 37
+Next token is token PONTO ()
+Reducing stack by rule 38 (line 146):
+   $1 = nterm termo ()
+-> $$ = nterm expressao ()
+Entering state 79
+Stack now 0 1 3 17 24 52 79
+Next token is token PONTO ()
+Shifting token PONTO ()
+LAC: initial context discarded due to shift
+Entering state 98
+Stack now 0 1 3 17 24 52 79 98
+Reading a token
+Next token is token ESCREVA ()
+LAC: initial context established for ESCREVA
+LAC: checking lookahead ESCREVA: R22 G19 R17 G51 R16 G17 S10
+Reducing stack by rule 22 (line 101):
+   $1 = nterm variavel ()
+   $2 = token ATRIBUICAO ()
+   $3 = nterm expressao ()
+   $4 = token PONTO ()
+-> $$ = nterm atribuicao ()
+Entering state 19
+Stack now 0 1 3 17 19
+Next token is token ESCREVA ()
+Reducing stack by rule 17 (line 93):
+   $1 = nterm atribuicao ()
+-> $$ = nterm comando ()
+Entering state 51
+Stack now 0 1 3 17 51
+Next token is token ESCREVA ()
+Reducing stack by rule 16 (line 89):
+   $1 = nterm comandos ()
+   $2 = nterm comando ()
+-> $$ = nterm comandos ()
+Entering state 17
+Stack now 0 1 3 17
+Next token is token ESCREVA ()
+Shifting token ESCREVA ()
+LAC: initial context discarded due to shift
+Entering state 10
+Stack now 0 1 3 17 10
+Reading a token
+Next token is token TEXTO ()
+Shifting token TEXTO ()
+Entering state 27
+Stack now 0 1 3 17 10 27
+Reading a token
+Next token is token VIRGULA ()
+LAC: initial context established for VIRGULA
+LAC: checking lookahead VIRGULA: R29 G29 R27 G28 S56
+Reducing stack by rule 29 (line 123):
+   $1 = token TEXTO ()
+-> $$ = nterm item_saida ()
+Entering state 29
+Stack now 0 1 3 17 10 29
+Next token is token VIRGULA ()
+Reducing stack by rule 27 (line 118):
+   $1 = nterm item_saida ()
+-> $$ = nterm lista_saida ()
+Entering state 28
+Stack now 0 1 3 17 10 28
+Next token is token VIRGULA ()
+Shifting token VIRGULA ()
+LAC: initial context discarded due to shift
+Entering state 56
+Stack now 0 1 3 17 10 28 56
+Reading a token
+Next token is token IDENTIFICADOR ()
+Shifting token IDENTIFICADOR ()
+Entering state 13
+Stack now 0 1 3 17 10 28 56 13
+Reading a token
+Next token is token PONTO ()
+LAC: initial context established for PONTO
+LAC: checking lookahead PONTO: R34 G30 R30 G81 R28 G28 S55
+Reducing stack by rule 34 (line 138):
+   $1 = token IDENTIFICADOR ()
+-> $$ = nterm variavel ()
+Entering state 30
+Stack now 0 1 3 17 10 28 56 30
+Next token is token PONTO ()
+Reducing stack by rule 30 (line 124):
+   $1 = nterm variavel ()
+-> $$ = nterm item_saida ()
+Entering state 81
+Stack now 0 1 3 17 10 28 56 81
+Next token is token PONTO ()
+Reducing stack by rule 28 (line 119):
+   $1 = nterm lista_saida ()
+   $2 = token VIRGULA ()
+   $3 = nterm item_saida ()
+-> $$ = nterm lista_saida ()
+Entering state 28
+Stack now 0 1 3 17 10 28
+Next token is token PONTO ()
+Shifting token PONTO ()
+LAC: initial context discarded due to shift
+Entering state 55
+Stack now 0 1 3 17 10 28 55
+Reading a token
+Next token is token FIMPROG ()
+LAC: initial context established for FIMPROG
+LAC: checking lookahead FIMPROG: R26 G21 R19 G51 R16 G17 S50
+Reducing stack by rule 26 (line 114):
+   $1 = token ESCREVA ()
+   $2 = nterm lista_saida ()
+   $3 = token PONTO ()
+-> $$ = nterm saida ()
+Entering state 21
+Stack now 0 1 3 17 21
+Next token is token FIMPROG ()
+Reducing stack by rule 19 (line 95):
+   $1 = nterm saida ()
+-> $$ = nterm comando ()
+Entering state 51
+Stack now 0 1 3 17 51
+Next token is token FIMPROG ()
+Reducing stack by rule 16 (line 89):
+   $1 = nterm comandos ()
+   $2 = nterm comando ()
+-> $$ = nterm comandos ()
+Entering state 17
+Stack now 0 1 3 17
+Next token is token FIMPROG ()
+Shifting token FIMPROG ()
+LAC: initial context discarded due to shift
+Entering state 50
+Stack now 0 1 3 17 50
+Reading a token
+Now at end of input.
+LAC: initial context established for end of file
+LAC: checking lookahead end of file: R1 G2 S4
+Reducing stack by rule 1 (line 49):
+   $1 = token PROGRAMA ()
+   $2 = nterm declaracoes ()
+   $3 = nterm comandos ()
+   $4 = token FIMPROG ()
+-> $$ = nterm programa ()
+Entering state 2
+Stack now 0 2
+Now at end of input.
+Shifting token end of file ()
+LAC: initial context discarded due to shift
+Entering state 4
+Stack now 0 2 4
+Stack now 0 2 4
+Cleanup: popping token end of file ()
+Cleanup: popping nterm programa ()
+Linha 1 | PROGRAMA             | PROGRAMA
+Linha 5 | TIPO_INTEIRO         | INTEIRO
+Linha 5 | IDENTIFICADOR        | x
+Linha 5 | VIRGULA              | ,
+Linha 5 | IDENTIFICADOR        | y
+Linha 5 | PONTO                | .
+Linha 6 | TIPO_REAL            | REAL
+Linha 6 | IDENTIFICADOR        | media
+Linha 6 | PONTO                | .
+Linha 10 | IDENTIFICADOR        | x
+Linha 10 | ATRIBUICAO           | :=
+Linha 10 | NUM_INTEIRO          | 10
+Linha 10 | PONTO                | .
+Linha 11 | IDENTIFICADOR        | y
+Linha 11 | ATRIBUICAO           | :=
+Linha 11 | NUM_INTEIRO          | 20
+Linha 11 | PONTO                | .
+Linha 13 | IDENTIFICADOR        | media
+Linha 13 | ATRIBUICAO           | :=
+Linha 13 | ABRE_PARENTESES      | (
+Linha 13 | IDENTIFICADOR        | x
+Linha 13 | SOMA                 | +
+Linha 13 | IDENTIFICADOR        | y
+Linha 13 | FECHA_PARENTESES     | )
+Linha 13 | DIVISAO              | /
+Linha 13 | NUM_INTEIRO          | 2
+Linha 13 | PONTO                | .
+Linha 15 | ESCREVA              | ESCREVA
+Linha 15 | TEXTO                | "Resultado: "
+Linha 15 | VIRGULA              | ,
+Linha 15 | IDENTIFICADOR        | media
+Linha 15 | PONTO                | .
+Linha 17 | FIMPROG              | FIMPROG
+
+Analise concluida com sucesso.

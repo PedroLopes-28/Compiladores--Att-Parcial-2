@@ -1,0 +1,29 @@
+{
+  "name": "alg26-ide",
+  "version": "1.0.0",
+  "description": "",
+  "main": "electron/main.cjs",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:frontend": "npm --prefix frontend run dev -- --host 127.0.0.1 --port 5173 --strictPort",
+    "dev:electron": "wait-on http://127.0.0.1:5173 && electron . --dev",
+    "dev": "concurrently -k \"npm run dev:frontend\" \"npm run dev:electron\"",
+    "build:compiler": "make -C compiler",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:compiler && npm run build:frontend",
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "electron": "^45.6.0",
+    "wait-on": "^9.5.1"
+  },
+  "private": true
+}

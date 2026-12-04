@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# React / Vite
+frontend/dist/
+
+# Compilador
+compiler/build/
+
+# Arquivos de log
+*.log
+
+# Ambiente
+.env
+.env.local

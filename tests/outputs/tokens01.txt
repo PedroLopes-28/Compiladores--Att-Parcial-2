@@ -1,0 +1,35 @@
+Linha 1 | PROGRAMA             | PROGRAMA
+Linha 5 | TIPO_INTEIRO         | INTEIRO
+Linha 5 | IDENTIFICADOR        | x
+Linha 5 | VIRGULA              | ,
+Linha 5 | IDENTIFICADOR        | y
+Linha 5 | PONTO                | .
+Linha 6 | TIPO_REAL            | REAL
+Linha 6 | IDENTIFICADOR        | media
+Linha 6 | PONTO                | .
+Linha 10 | IDENTIFICADOR        | x
+Linha 10 | ATRIBUICAO           | :=
+Linha 10 | NUM_INTEIRO          | 10
+Linha 10 | PONTO                | .
+Linha 11 | IDENTIFICADOR        | y
+Linha 11 | ATRIBUICAO           | :=
+Linha 11 | NUM_INTEIRO          | 20
+Linha 11 | PONTO                | .
+Linha 13 | IDENTIFICADOR        | media
+Linha 13 | ATRIBUICAO           | :=
+Linha 13 | ABRE_PARENTESES      | (
+Linha 13 | IDENTIFICADOR        | x
+Linha 13 | SOMA                 | +
+Linha 13 | IDENTIFICADOR        | y
+Linha 13 | FECHA_PARENTESES     | )
+Linha 13 | DIVISAO              | /
+Linha 13 | NUM_INTEIRO          | 2
+Linha 13 | PONTO                | .
+Linha 15 | ESCREVA              | ESCREVA
+Linha 15 | TEXTO                | "Resultado: "
+Linha 15 | VIRGULA              | ,
+Linha 15 | IDENTIFICADOR        | media
+Linha 15 | PONTO                | .
+Linha 17 | FIMPROG              | FIMPROG
+
+Analise concluida com sucesso.

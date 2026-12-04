@@ -1,0 +1,263 @@
+
+/* Container principal */
+
+.ast-view {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    overflow: hidden;
+    background: var(--background);
+}
+
+/* Barra de ferramentas */
+
+.ast-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    gap: 12px;
+    padding: 10px 14px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+.ast-statistics {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.ast-statistics svg {
+    color: var(--accent);
+}
+
+.ast-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.ast-actions button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    color: var(--text);
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.ast-actions button:hover {
+    background: #21262d;
+    color: var(--accent);
+}
+
+/* Area de renderizacao */
+
+.ast-canvas {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+}
+
+/* No da AST */
+
+.ast-node {
+    --node-color: #6e7681;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 200px;
+    height: 90px;
+
+    padding: 10px;
+
+    gap: 6px;
+
+    background: #161b22;
+
+    border: 1.5px solid var(--node-color);
+
+    border-radius: 8px;
+
+    font-family: Consolas, monospace;
+
+    cursor: grab;
+}
+
+.ast-node:active {
+    cursor: grabbing;
+}
+
+.ast-node-selected {
+    box-shadow: 0 0 0 3px var(--node-color);
+}
+
+.ast-node-type {
+    max-width: 100%;
+    color: var(--node-color);
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ast-node-value {
+    max-width: 100%;
+    color: var(--text);
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ast-node-line {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* Categorias */
+
+.ast-node-estrutura {
+    --node-color: #58a6ff;
+}
+
+.ast-node-declaracao {
+    --node-color: #2dd4bf;
+}
+
+.ast-node-tipo {
+    --node-color: #79c0ff;
+}
+
+.ast-node-comando {
+    --node-color: #ffa657;
+}
+
+.ast-node-operacao {
+    --node-color: #d2a8ff;
+}
+
+.ast-node-identificador {
+    --node-color: #8b949e;
+}
+
+.ast-node-constante {
+    --node-color: #3fb950;
+}
+
+.ast-node-outro {
+    --node-color: #6e7681;
+}
+
+/* Pontos de conexao */
+
+.ast-node .react-flow__handle {
+    width: 7px;
+    height: 7px;
+    background: var(--node-color);
+    border: 1px solid #0d1117;
+}
+
+/* Informacoes do no selecionado */
+
+.ast-details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 14px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+}
+
+.ast-details strong {
+    color: var(--accent);
+}
+
+.ast-details span {
+    overflow-wrap: anywhere;
+}
+
+/* Legenda */
+
+.ast-legend {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    gap: 12px;
+    padding: 10px 14px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+}
+
+.ast-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: capitalize;
+}
+
+.ast-legend-color {
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+}
+
+/* Personalizacao do React Flow */
+
+.ast-view .react-flow__controls {
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.ast-view .react-flow__controls-button {
+    background: var(--surface);
+    color: var(--text);
+    fill: var(--text);
+    border-bottom: 1px solid var(--border);
+}
+
+.ast-view .react-flow__controls-button:hover {
+    background: #21262d;
+}
+
+.ast-view .react-flow__minimap {
+    width: 140px;
+    height: 100px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.ast-view .react-flow__attribution {
+    background: var(--surface);
+    font-size: 9px;
+}
+.ast-view .react-flow {
+    background: var(--background);
+    color: var(--text);
+}
+
+.ast-view .react-flow__pane {
+    background: transparent;
+}

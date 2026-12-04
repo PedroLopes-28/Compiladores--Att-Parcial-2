@@ -1,0 +1,23 @@
+Linha 1 | Coluna 1 | PROGRAMA             | PROGRAMA
+Linha 3 | Coluna 5 | TIPO_INTEIRO         | INTEIRO
+Linha 3 | Coluna 13 | IDENTIFICADOR        | x
+Linha 3 | Coluna 14 | PONTO                | .
+Linha 5 | Coluna 5 | IDENTIFICADOR        | x
+Linha 5 | Coluna 7 | ATRIBUICAO           | :=
+Linha 5 | Coluna 10 | NUM_INTEIRO          | 10
+Linha 5 | Coluna 13 | SOMA                 | +
+Linha 5 | Coluna 15 | NUM_INTEIRO          | 2
+Linha 5 | Coluna 17 | MULTIPLICACAO        | *
+Linha 5 | Coluna 19 | NUM_INTEIRO          | 3
+Linha 5 | Coluna 20 | PONTO                | .
+Linha 7 | Coluna 5 | ESCREVA              | ESCREVA
+Linha 7 | Coluna 13 | IDENTIFICADOR        | x
+Linha 7 | Coluna 14 | PONTO                | .
+Linha 9 | Coluna 1 | FIMPROG              | FIMPROG
+
+============================
+ANALISE SEMANTICA
+============================
+Nenhum erro semantico encontrado.
+
+Analise concluida com sucesso.
